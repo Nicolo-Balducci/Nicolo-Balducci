@@ -8,7 +8,7 @@
     "actions": [
       {
         "label": "Email",
-        "href": "mailto:n.balducci@pm.univpm.it",
+        "href": "mailto:n.balducci@staff.univpm.it",
         "primary": true
       },
       {
