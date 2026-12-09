@@ -39,8 +39,13 @@
             },
             {
               "name": "cv",
-              "label": "Cv",
-              "type": "string"
+              "label": "Curriculum vitae (PDF)",
+              "type": "file",
+              "options": {
+                "extensions": [
+                  "pdf"
+                ]
+              }
             },
             {
               "name": "actions",
