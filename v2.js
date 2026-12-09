@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);
 function el(tag,text,cls){const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n}
 function url(v){if(typeof v!=="string"||!v.trim())return null;try{const u=new URL(v,location.href);return ["https:","http:","mailto:"].includes(u.protocol)?u.href:null}catch{return null}}
-function link(item){const a=el("a",item.label,item.primary?"primary":"");const u=url(item.href);if(u)a.href=u;return a}
+function link(item){const a=el("a",item.label,item.primary?"primary":"");const u=url(item.href);if(u){a.href=u;if(!u.startsWith("mailto:")&&!item.href.trim().startsWith("#")){a.target="_blank";a.rel="noopener noreferrer";}}return a}
 function links(id,items){$(id).replaceChildren(...(items||[]).filter(i=>url(i.href)).map(link))}
 const root=document.documentElement;try{root.dataset.theme=localStorage.getItem("nb-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch{}
 $("theme").onclick=()=>{root.dataset.theme=root.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("nb-theme",root.dataset.theme)}catch{}};
