@@ -46,6 +46,10 @@
   ],
   "profileLinks": [
     {
+      "label": "Google Scholar",
+      "href": "https://scholar.google.com/citations?user=axJfS9MAAAAJ&hl=en"
+    },
+    {
       "label": "ORCID",
       "href": "https://orcid.org/0009-0001-4419-6047"
     },
@@ -114,8 +118,8 @@
       "description": "Doctoral thesis submitted; awaiting final defence. Supervisors: Alessandro Sterlacchini and Francesco Venturini."
     },
     {
-      "period": "2026",
-      "title": "Visiting Researcher",
+      "period": "Jun 2026 – Present",
+      "title": "Research Collaboration",
       "institution": "Competition and Markets Authority (CMA), London, UK",
       "description": "Research collaboration focusing on firm-level innovation, mergers and acquisitions, and technological change. Worked with large-scale European firm-level and patent datasets, applying Python-based data processing, entity resolution, fuzzy matching, and patent text analysis to support empirical research on innovation, market dynamics, and competition policy."
     },
