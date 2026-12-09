@@ -1,0 +1,308 @@
+{
+  "media": {
+    "input": "images",
+    "output": "images"
+  },
+  "content": [
+    {
+      "name": "academic",
+      "label": "Academic website",
+      "type": "file",
+      "path": "content.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "hero",
+          "label": "Hero",
+          "type": "object",
+          "list": false,
+          "fields": [
+            {
+              "name": "name",
+              "label": "Name",
+              "type": "string"
+            },
+            {
+              "name": "role",
+              "label": "Role",
+              "type": "string"
+            },
+            {
+              "name": "profileImage",
+              "label": "Profile Image",
+              "type": "image"
+            },
+            {
+              "name": "summary",
+              "label": "Summary",
+              "type": "text"
+            },
+            {
+              "name": "cv",
+              "label": "Cv",
+              "type": "string"
+            },
+            {
+              "name": "actions",
+              "label": "Actions",
+              "type": "object",
+              "list": true,
+              "fields": [
+                {
+                  "name": "label",
+                  "label": "Label",
+                  "type": "string"
+                },
+                {
+                  "name": "href",
+                  "label": "Href",
+                  "type": "string"
+                },
+                {
+                  "name": "primary",
+                  "label": "Primary",
+                  "type": "boolean"
+                }
+              ]
+            },
+            {
+              "name": "meta",
+              "label": "Meta",
+              "type": "string",
+              "list": true
+            },
+            {
+              "name": "stats",
+              "label": "Stats",
+              "type": "object",
+              "list": true,
+              "fields": [
+                {
+                  "name": "value",
+                  "label": "Value",
+                  "type": "string"
+                },
+                {
+                  "name": "label",
+                  "label": "Label",
+                  "type": "string"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "about",
+          "label": "About",
+          "type": "text",
+          "list": true
+        },
+        {
+          "name": "focusAreas",
+          "label": "Focus Areas",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "profileLinks",
+          "label": "Profile Links",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "label",
+              "label": "Label",
+              "type": "string"
+            },
+            {
+              "name": "href",
+              "label": "Href",
+              "type": "string"
+            },
+            {
+              "name": "primary",
+              "label": "Primary",
+              "type": "boolean"
+            }
+          ]
+        },
+        {
+          "name": "projects",
+          "label": "Projects",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string"
+            },
+            {
+              "name": "period",
+              "label": "Period",
+              "type": "string"
+            },
+            {
+              "name": "text",
+              "label": "Text",
+              "type": "text"
+            },
+            {
+              "name": "link",
+              "label": "Link",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "name": "research",
+          "label": "Research",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string"
+            },
+            {
+              "name": "text",
+              "label": "Text",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "name": "timeline",
+          "label": "Timeline",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "period",
+              "label": "Period",
+              "type": "string"
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string"
+            },
+            {
+              "name": "institution",
+              "label": "Institution",
+              "type": "string"
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "name": "publications",
+          "label": "Publications",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "type",
+              "label": "Type",
+              "type": "string"
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string"
+            },
+            {
+              "name": "authors",
+              "label": "Authors",
+              "type": "string"
+            },
+            {
+              "name": "venue",
+              "label": "Venue",
+              "type": "string"
+            },
+            {
+              "name": "year",
+              "label": "Year",
+              "type": "string"
+            },
+            {
+              "name": "abstract",
+              "label": "Abstract",
+              "type": "text"
+            },
+            {
+              "name": "links",
+              "label": "Links",
+              "type": "object",
+              "list": true,
+              "fields": [
+                {
+                  "name": "label",
+                  "label": "Label",
+                  "type": "string"
+                },
+                {
+                  "name": "href",
+                  "label": "Href",
+                  "type": "string"
+                },
+                {
+                  "name": "primary",
+                  "label": "Primary",
+                  "type": "boolean"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "contact",
+          "label": "Contact",
+          "type": "object",
+          "list": false,
+          "fields": [
+            {
+              "name": "text",
+              "label": "Text",
+              "type": "text"
+            },
+            {
+              "name": "actions",
+              "label": "Actions",
+              "type": "object",
+              "list": true,
+              "fields": [
+                {
+                  "name": "label",
+                  "label": "Label",
+                  "type": "string"
+                },
+                {
+                  "name": "href",
+                  "label": "Href",
+                  "type": "string"
+                },
+                {
+                  "name": "primary",
+                  "label": "Primary",
+                  "type": "boolean"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "footer",
+          "label": "Footer",
+          "type": "string"
+        }
+      ]
+    }
+  ]
+}
