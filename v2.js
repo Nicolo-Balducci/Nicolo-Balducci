@@ -8,7 +8,7 @@ const root=document.documentElement;try{root.dataset.theme=localStorage.getItem(
 $("theme").onclick=()=>{root.dataset.theme=root.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("nb-theme",root.dataset.theme)}catch{}};
 async function init(){const response=await fetch("content.json");if(!response.ok)throw Error("Content unavailable");const d=await response.json();const h=d.hero;document.title=h.name+" | Research Portfolio";$("name").textContent=h.name; $("affiliation").textContent=(h.meta||[]).join(" · ");
 $("role").textContent=h.role;$("summary").textContent=h.summary;const portrait=url((h.profileImage||"").replace(/^\/images\//,"images/"));if(portrait)$("portrait").src=portrait;
-links("actions",[...(h.cv?[{label:"Download CV",href:h.cv,primary:true}]:[]),...(h.actions||[])]);
+links("actions",[...(h.cv?[{label:"Download CV",href:h.cv.replace(/^\/images\//,"images/"),primary:true}]:[]),...(h.actions||[])]);
 links("profiles",d.profileLinks.filter(x=>["ORCID","ResearchGate","RePEc / IDEAS","Google Scholar"].includes(x.label)));
 $("bio").replaceChildren(...d.about.map(x=>el("p",x)));$("tags").replaceChildren(...d.focusAreas.map(x=>el("span",x)));
 $("projects").replaceChildren(...(d.projects||[]).map(x=>{const n=el("article",null,"project");n.append(el("p",x.period,"kicker"),el("h3",x.title),el("p",x.text));if(x.link)n.append(link({label:"Project details ↗",href:x.link}));return n}));
