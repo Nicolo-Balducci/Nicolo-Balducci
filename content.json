@@ -4,6 +4,7 @@
     "role": "Research Fellow in Applied Economics",
     "profileImage": "images/Profile.png",
     "summary": "I study how technological change shapes firm productivity, industrial dynamics and regional innovation. I am a Research Fellow at Marche Polytechnic University, contributing to the Horizon Europe IAMBRIDGE project, and completing my PhD in Economics.",
+    "cv": "images/Nicolo_Balducci_CV.pdf",
     "actions": [
       {
         "label": "Email",
@@ -25,9 +26,7 @@
       "Marche Polytechnic University (UNIVPM)",
       "Department of Economic and Social Sciences (DISES)",
       "Ancona, Italy"
-    ],
-    "stats": [],
-    "cv": ""
+    ]
   },
   "about": [
     "My doctoral thesis, Three Essays on Green and Digital Innovation: Impact on Firm Productivity and Regional Diffusion, has been submitted for examination. I am awaiting the final defence.",
@@ -47,47 +46,66 @@
   "profileLinks": [
     {
       "label": "Google Scholar",
-      "href": "https://scholar.google.com/citations?user=axJfS9MAAAAJ&hl=en"
+      "href": "https://scholar.google.com/citations?user=axJfS9MAAAAJ&hl=en",
+      "primary": false
     },
     {
       "label": "ORCID",
-      "href": "https://orcid.org/0009-0001-4419-6047"
+      "href": "https://orcid.org/0009-0001-4419-6047",
+      "primary": false
     },
     {
       "label": "ResearchGate",
-      "href": "https://www.researchgate.net/profile/Nicolo-Balducci-4"
+      "href": "https://www.researchgate.net/profile/Nicolo-Balducci-4",
+      "primary": false
     },
     {
       "label": "RePEc / IDEAS",
-      "href": "https://ideas.repec.org/e/pba2229.html"
+      "href": "https://ideas.repec.org/e/pba2229.html",
+      "primary": false
     },
     {
       "label": "Marche Polytechnic University",
-      "href": "https://www.univpm.it/"
+      "href": "https://www.univpm.it/",
+      "primary": false
     },
     {
       "label": "Department of Economic and Social Sciences (DISES)",
-      "href": "https://dises.univpm.it/"
+      "href": "https://dises.univpm.it/",
+      "primary": false
     },
     {
       "label": "University of Valencia",
-      "href": "https://www.uv.es/"
+      "href": "https://www.uv.es/",
+      "primary": false
     },
     {
       "label": "Supervisor — Francesco Venturini",
-      "href": "https://www.uniurb.it/persone/francesco-venturini"
+      "href": "https://www.uniurb.it/persone/francesco-venturini",
+      "primary": false
     },
     {
       "label": "Supervisor — Alessandro Sterlacchini",
-      "href": "https://www.univpm.it/Entra/Titolari_di_incarichi_dirigenziali/Alessandro_Sterlacchini_Direttore_Dipartimento_Dises"
+      "href": "https://www.univpm.it/Entra/Titolari_di_incarichi_dirigenziali/Alessandro_Sterlacchini_Direttore_Dipartimento_Dises",
+      "primary": false
     },
     {
       "label": "LinkedIn",
-      "href": "https://www.linkedin.com/in/nicol%C3%B2-balducci-b164b5232/"
+      "href": "https://www.linkedin.com/in/nicol%C3%B2-balducci-b164b5232/",
+      "primary": false
     },
     {
       "label": "GitHub",
-      "href": "https://github.com/Nicolo-Balducci"
+      "href": "https://github.com/Nicolo-Balducci",
+      "primary": false
+    }
+  ],
+  "projects": [
+    {
+      "title": "IAMBRIDGE",
+      "period": "Nov 2026 – Present",
+      "text": "Horizon Europe · Innovation ecosystems, additive manufacturing and sustainable technological development.",
+      "link": "https://www.univpm.it/Entra/Comunicati_stampa_1/Horizon_Europe_al_via_IAMBRIDGE"
     }
   ],
   "research": [
@@ -225,7 +243,8 @@
       "links": [
         {
           "label": "Full text",
-          "href": "https://www.researchgate.net/publication/418918713_Firm_productivity_and_energy-saving_innovation"
+          "href": "https://www.researchgate.net/publication/418918713_Firm_productivity_and_energy-saving_innovation",
+          "primary": false
         }
       ]
     },
@@ -239,15 +258,18 @@
       "links": [
         {
           "label": "Article page",
-          "href": "https://economiamarche.univpm.it/index.php/em/article/view/183"
+          "href": "https://economiamarche.univpm.it/index.php/em/article/view/183",
+          "primary": false
         },
         {
           "label": "DOI",
-          "href": "https://doi.org/10.57638/3034-823ESGRD"
+          "href": "https://doi.org/10.57638/3034-823ESGRD",
+          "primary": false
         },
         {
           "label": "PDF",
-          "href": "https://iris.univpm.it/retrieve/12bd55de-8783-485f-8c9c-0ff0ca702613/Balducci_Sterlacchini_EcoMarche_VoR_2024.pdf"
+          "href": "https://iris.univpm.it/retrieve/12bd55de-8783-485f-8c9c-0ff0ca702613/Balducci_Sterlacchini_EcoMarche_VoR_2024.pdf",
+          "primary": false
         }
       ]
     }
@@ -267,13 +289,5 @@
       }
     ]
   },
-  "footer": "© Nicolò Balducci",
-  "projects": [
-    {
-      "title": "IAMBRIDGE",
-      "period": "Nov 2026 – Present",
-      "text": "Horizon Europe · Innovation ecosystems, additive manufacturing and sustainable technological development.",
-      "link": "https://www.univpm.it/Entra/Comunicati_stampa_1/Horizon_Europe_al_via_IAMBRIDGE"
-    }
-  ]
+  "footer": "© Nicolò Balducci"
 }
