@@ -239,7 +239,7 @@
       "authors": "Nicolò Balducci; Alessandro Sterlacchini; Francesco Venturini",
       "venue": "ResearchGate",
       "year": "2026",
-      "abstract": "Using panel data on nearly 30,000 Italian and Spanish firms (2012–2021), this paper investigates the relationship between energy-saving patenting and total factor productivity. The average estimated premium is about 9%, concentrated among large firms, with substantial country heterogeneity.",
+      "abstract": "This paper examines whether firms that develop energy-saving technologies experience productivity gains after introducing these innovations. Using panel data on nearly 30,000 Italian and Spanish firms from 2012 to 2021, we combine company balance-sheet data with information on patenting activity. We identify energy-saving patents using a novel procedure that combines technology classes with patent text processed through a dictionary of keywords expanded using advanced Large Language Models. We estimate Total Factor Productivity (TFP) using Wooldridge's control-function approach and examine its relationship with energy-saving innovation through structural regressions and event analysis. Dynamic effects are identified using the Local Projections Difference-inDifferences (LP-DiD) estima-tor, complemented by propensity score matching. Energy-saving patenting is associated with an average TFP increase of about 9%. This premium is concentrated among large firms, for which estimates indicate gains of 27%. There are important differences across countries, with productivity gains from energy-saving innovation being large and significant mainly among Spanish firms.",
       "links": [
         {
           "label": "Full text",
@@ -254,7 +254,7 @@
       "authors": "Alessandro Sterlacchini; Nicolò Balducci",
       "venue": "Economia Marche - Journal of Applied Economics",
       "year": "2025",
-      "abstract": "This article studies the relationship between ESG ratings and green patenting among more than 1,000 large corporations included among the world’s top R&D investors, with a focus on the 2016–2018 period.",
+      "abstract": "By considering over 1,000 large corporations that are among the top R&D investors worldwide, this paper examines the relationship between ESG ratings and green patents over the years 2016-2018. We find significant associations between corporate ESG scores and green patents, indicating that the companies investing heavily in R&D are increasingly adopting and documenting ESG practices by targeting environmentally sustainable innovations.  ",
       "links": [
         {
           "label": "Article page",
